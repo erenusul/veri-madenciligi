@@ -1,0 +1,85 @@
+# PDF Dosyaları
+*.pdf
+**/*.pdf
+
+# Python
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/.Python
+**/*.so
+**/.pytest_cache/
+**/venv/
+**/env/
+**/.venv/
+ml_service/
+*.backup
+*.bak
+
+# İşlenmiş Veriler (JSON/CSV çıktıları)
+pdf_extractor/data/processed/*.json
+pdf_extractor/data/processed/*.csv
+# Ham PDF'ler de ignore ediliyor (yukarıda *.pdf var)
+
+# Node.js / Frontend
+viewer-app/node_modules/
+viewer-app/dist/
+viewer-app/.vite/
+viewer-app/public/*.json
+viewer-app/public/*.csv
+# Sadece vite.svg kalabilir, diğerleri ignore edilsin
+
+# .NET / Build
+bin/
+obj/
+*.db
+*.db-shm
+*.db-wal
+*.dll
+*.pdb
+*.deps.json
+*.runtimeconfig.json
+appsettings.Development.json
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.expo/
+recovery_backups/
+
+# ML Model Checkpoints (çok büyük dosyalar)
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.pb
+ml-service/models/checkpoints/
+ml-service/logs/
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
